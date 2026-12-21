@@ -1,0 +1,29 @@
+{
+	"compilerOptions": {
+		// basic options
+		"target": "es2022",
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"lib": ["es2022"],
+
+		// directories
+		"rootDir": "./src",
+		"outDir": "./dist",
+
+		// type safety options
+		"strict": true,
+		"noImplicitAny": true,
+		"strictNullChecks": true,
+		"noUnusedParameters": true,
+		"noUnusedLocals": true,
+		"noImplicitReturns": true,
+		"noFallthroughCasesInSwitch": true,
+
+		// additional checks
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true,
+		"types": ["node"]
+	},
+	"include": ["src/**/*.ts"],
+	"exclude": ["node_mudles", "dist", ".vscode"]
+}

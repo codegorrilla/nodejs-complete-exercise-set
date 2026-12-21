@@ -1,0 +1,29 @@
+{
+	"name": "jwt",
+	"version": "1.0.0",
+	"description": "Crash course on jwt(JSON web tokens)",
+	"keywords": [
+		"jwt"
+	],
+	"author": "Sanjib Adhya",
+	"type": "commonjs",
+	"main": "server.ts",
+	"scripts": {
+		"build": "tsc",
+		"dev": "tsx --watch src/server.ts",
+		"start": "node dist/server.js"
+	},
+	"devDependencies": {
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.6",
+		"@types/jsonwebtoken": "^9.0.10",
+		"@types/node": "^26.6.12",
+		"tsx": "^4.23.16",
+		"typescript": "^7.1.2"
+	},
+	"dependencies": {
+		"cors": "^2.8.6",
+		"express": "^5.3.0",
+		"jsonwebtoken": "^9.0.3"
+	}
+}
